@@ -7,5 +7,6 @@ LOOPS
 ARRAYS -STRING
 FUNCTIONS
 POITERS
+
 GOAL
 Learning programming and becoming a full stack Developer with ai.
