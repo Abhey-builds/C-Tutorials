@@ -1,0 +1,21 @@
+#include<stdio.h>
+int main() {
+    int num;
+    printf("enter num : ");
+    scanf("%d", &num);
+
+ if (num>0) 
+ {
+    if (num%2==0) 
+    {
+        printf("positive even");
+    }
+        else {
+        printf("positive odd");
+    } 
+}
+    else {
+        printf("negative or zero");
+    }
+    return 0;
+}
